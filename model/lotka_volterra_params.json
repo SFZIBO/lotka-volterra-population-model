@@ -1,0 +1,25 @@
+{
+    "alpha": 0.8,
+    "beta": 0.1,
+    "gamma": 0.4,
+    "delta": 0.05,
+    "initial_prey": 1.0,
+    "initial_predator": 2.509290389936298,
+    "time_span": [
+        0.0,
+        61.0
+    ],
+    "model_version": "1.0",
+    "training_date": "2025-12-26 14:49:52",
+    "description": "Lotka-Volterra model for Eastern Mosquitofish (predator) and Least Killifish (prey) dynamics",
+    "species": {
+        "prey": "Least Killifish (Heterandria formosa)",
+        "predator": "Eastern Mosquitofish (Gambusia holbrooki)"
+    },
+    "metrics": {
+        "prey_mse": 1498.9250718822523,
+        "predator_mse": 80.84358341284559,
+        "prey_r2": -0.30314103752592914,
+        "predator_r2": -10.014657741229431
+    }
+}
